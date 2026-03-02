@@ -116,11 +116,11 @@
             transform: translateY(-3px);
             box-shadow: 0 8px 20px rgba(108, 92, 231, 0.4);
         }
-        .btn-trial {
+        .btn-free {
             background: linear-gradient(90deg, #00b894, #00cec9);
             box-shadow: 0 5px 15px rgba(0, 184, 148, 0.3);
         }
-        .btn-trial:hover {
+        .btn-free:hover {
             box-shadow: 0 8px 20px rgba(0, 184, 148, 0.4);
         }
 
@@ -188,73 +188,6 @@
             font-weight: bold;
             font-size: 1.2rem;
             margin-bottom: 15px;
-        }
-
-        /* Карточки тарифов */
-        .tariffs-container {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
-            gap: 25px;
-            margin-top: 20px;
-        }
-        .tariff-card {
-            background: rgba(40, 40, 70, 0.8);
-            border-radius: 18px;
-            padding: 30px 25px;
-            text-align: center;
-            border: 2px solid transparent;
-            transition: all 0.3s ease;
-            position: relative;
-            overflow: hidden;
-        }
-        .tariff-card:hover {
-            border-color: #6c5ce7;
-            transform: translateY(-8px);
-        }
-        .tariff-badge {
-            position: absolute;
-            top: 15px;
-            right: -35px;
-            background: #e17055;
-            color: white;
-            padding: 5px 35px;
-            transform: rotate(45deg);
-            font-size: 0.8rem;
-            font-weight: bold;
-        }
-        .tariff-icon {
-            font-size: 3rem;
-            margin-bottom: 15px;
-        }
-        .tariff-name {
-            font-size: 1.5rem;
-            margin-bottom: 10px;
-            color: #ffffff;
-        }
-        .tariff-price {
-            font-size: 2.2rem;
-            font-weight: bold;
-            color: #00b894;
-            margin: 15px 0;
-        }
-        .tariff-free .tariff-price {
-            color: #6c5ce7;
-        }
-        .tariff-features {
-            text-align: left;
-            margin: 20px 0;
-        }
-        .tariff-features li {
-            margin-bottom: 8px;
-            padding-left: 25px;
-            position: relative;
-        }
-        .tariff-features li:before {
-            content: "✓";
-            color: #00b894;
-            position: absolute;
-            left: 0;
-            font-weight: bold;
         }
 
         /* Контакты поддержки */
@@ -349,9 +282,6 @@
                 width: 100%;
                 justify-content: center;
             }
-            .tariffs-container {
-                grid-template-columns: 1fr;
-            }
             .support-contacts {
                 flex-direction: column;
                 align-items: center;
@@ -371,9 +301,6 @@
             }
             .section-title {
                 font-size: 1.3rem;
-            }
-            .tariff-price {
-                font-size: 1.8rem;
             }
         }
     </style>
@@ -403,23 +330,11 @@
                 <a href="https://t.me/BlastTGService_bot" class="action-btn" target="_blank">
                     <i class="fab fa-telegram"></i> Перейти к боту
                 </a>
-                <a href="#trial" class="action-btn btn-trial">
-                    <i class="fas fa-gift"></i> Начать бесплатный тест
+                <a href="https://t.me/BlastTGService_bot" class="action-btn btn-free">
+                    <i class="fas fa-gift"></i> Начать бесплатно
                 </a>
             </div>
         </header>
-
-        <!-- Бесплатный тест -->
-        <section id="trial" class="section-card">
-            <h2 class="section-title"><i class="fas fa-gift"></i> 🎁 БЕСПЛАТНЫЙ ТЕСТ 24 ЧАСА</h2>
-            <p>Новым пользователям доступен 24-часовой бесплатный тест со всеми функциями:</p>
-            <ul class="emoji-list">
-                <li>• Полный доступ ко всем возможностям бота</li>
-                <li>• До 5 аккаунтов для тестирования</li>
-                <li>• Техническая поддержка в течение тестового периода</li>
-                <li>• Без ограничений по количеству сообщений</li>
-            </ul>
-        </section>
 
         <!-- Как запустить рассылку -->
         <section class="section-card">
@@ -434,7 +349,6 @@
                     <strong>✅ Важно:</strong>
                     <ul>
                         <li>В подключённых аккаунтах должны быть группы или чаты, куда вы планируете отправлять сообщения</li>
-                        <li>Количество аккаунтов зависит от выбранного тарифа (бесплатно — до 5 аккаунтов)</li>
                         <li>Используйте аккаунты с разными номерами для лучшей эффективности</li>
                         <li>Рекомендуем использовать уже готовые Telegram-аккаунты</li>
                     </ul>
@@ -519,7 +433,6 @@
             <ul>
                 <li>Посмотреть подключённые аккаунты</li>
                 <li>Проверить текущие настройки</li>
-                <li>Увидеть активный тариф и время до окончания</li>
                 <li>Посмотреть текст рассылки</li>
                 <li>Удалить аккаунты вручную</li>
                 <li>Отслеживать статистику использования</li>
@@ -573,7 +486,7 @@
             </div>
         </section>
 
-        <!-- Гарантии и отказ -->
+        <!-- Гарантии и поддержка -->
         <section class="section-card">
             <h2 class="section-title"><i class="fas fa-hands-helping"></i> 🛡️ ГАРАНТИИ И ПОДДЕРЖКА</h2>
             <p>Мы обеспечиваем:</p>
@@ -598,79 +511,6 @@
             </div>
         </section>
 
-        <!-- Тарифы -->
-        <section class="section-card">
-            <h2 class="section-title"><i class="fas fa-tags"></i> 💳 ТАРИФЫ И ОПЛАТА</h2>
-            
-            <div class="tariffs-container">
-                <!-- Бесплатный тест -->
-                <div class="tariff-card tariff-free">
-                    <div class="tariff-badge">ТЕСТ</div>
-                    <div class="tariff-icon">🎁</div>
-                    <h3 class="tariff-name">БЕСПЛАТНЫЙ ТЕСТ</h3>
-                    <p style="color:#a29bfe;">24 часа</p>
-                    <div class="tariff-price">БЕСПЛАТНО</div>
-                    <ul class="tariff-features">
-                        <li>До 5 аккаунтов</li>
-                        <li>Полный функционал</li>
-                        <li>Техническая поддержка</li>
-                    </ul>
-                    <a href="https://t.me/BlastTGService_bot" class="action-btn" target="_blank" style="padding:12px 24px; font-size:0.9rem; width:100%;">
-                        Начать тест
-                    </a>
-                </div>
-                
-                <!-- START -->
-                <div class="tariff-card">
-                    <div class="tariff-icon">🥉</div>
-                    <h3 class="tariff-name">START</h3>
-                    <p style="color:#a29bfe;">30 дней</p>
-                    <div class="tariff-price">20 USDT</div>
-                    <ul class="tariff-features">
-                        <li>До 10 аккаунтов</li>
-                        <li>Быстрая рассылка</li>
-                        <li>Базовая поддержка</li>
-                        <li>Статистика</li>
-                    </ul>
-                    <a href="https://t.me/BlastTGService_bot" class="action-btn" target="_blank" style="padding:12px 24px; font-size:0.9rem; width:100%;">
-                        Выбрать тариф
-                    </a>
-                </div>
-                
-                <!-- PRO -->
-                <div class="tariff-card">
-                    <div class="tariff-icon">🥈</div>
-                    <h3 class="tariff-name">PRO</h3>
-                    <p style="color:#a29bfe;">90 дней</p>
-                    <div class="tariff-price">35 USDT</div>
-                    <ul class="tariff-features">
-                        <li>До 50 аккаунтов</li>
-                        <li>Высокая скорость</li>
-                        <li>Приоритетная поддержка</li>
-                    </ul>
-                    <a href="https://t.me/BlastTGService_bot" class="action-btn" target="_blank" style="padding:12px 24px; font-size:0.9rem; width:100%;">
-                        Выбрать тариф
-                    </a>
-                </div>
-                
-                <!-- BUSINESS -->
-                <div class="tariff-card">
-                    <div class="tariff-icon">🥇</div>
-                    <h3 class="tariff-name">BUSINESS</h3>
-                    <p style="color:#a29bfe;">365 дней</p>
-                    <div class="tariff-price">100 USDT</div>
-                    <ul class="tariff-features">
-                        <li>До 100 аккаунтов</li>
-                        <li>Максимальная скорость</li>
-                        <li>VIP поддержка 24/7</li>
-                    </ul>
-                    <a href="https://t.me/BlastTGService_bot" class="action-btn" target="_blank" style="padding:12px 24px; font-size:0.9rem; width:100%;">
-                        Выбрать тариф
-                    </a>
-                </div>
-            </div>
-        </section>
-
         <!-- Поддержка -->
         <section class="section-card">
             <h2 class="section-title"><i class="fas fa-headset"></i> 📞 ПОДДЕРЖКА</h2>
@@ -685,7 +525,7 @@
                 
                 <div class="contact-card">
                     <div class="contact-icon"><i class="fas fa-user-tie"></i></div>
-                    <h3>Консультация по тарифу</h3>
+                    <h3>Консультация</h3>
                     <a href="https://t.me/illy228" class="contact-link" target="_blank">@illy228</a>
                 </div>
                 
@@ -786,16 +626,14 @@
             createStars();
             
             // Настройка анимации для карточек
-            document.querySelectorAll('.section-card, .tariff-card, .step').forEach(el => {
+            document.querySelectorAll('.section-card, .step').forEach(el => {
                 el.style.opacity = '0';
                 el.style.transform = 'translateY(20px)';
                 el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
                 observer.observe(el);
             });
             
-            // Быстрая проверка адаптивности
             console.log('BlastBot site loaded successfully!');
-            console.log('Mobile optimized:', window.innerWidth <= 768);
         });
         
         // Оптимизация для мобильных устройств
@@ -804,7 +642,6 @@
             const stars = document.getElementById('stars');
             
             if (isMobile && stars) {
-                // Уменьшаем количество звезд на мобильных для производительности
                 const starsCount = stars.children.length;
                 if (starsCount > 80) {
                     for (let i = 80; i < starsCount; i++) {
@@ -816,9 +653,7 @@
             }
         }
         
-        // Проверяем при изменении размера окна
         window.addEventListener('resize', checkMobileOptimization);
-        // И при загрузке
         window.addEventListener('load', checkMobileOptimization);
     </script>
 </body>
